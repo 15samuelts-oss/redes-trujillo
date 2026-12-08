@@ -78,7 +78,7 @@ redes-trujillo/
 
 ## Licencia
 
-[COMPLETAR: pendiente de decidir]
+Distribuido bajo licencia [MIT](LICENSE).
 
 ## Autor
 

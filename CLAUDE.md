@@ -26,7 +26,7 @@ Panel web de puntos de carga eléctrica: API REST en Java puro + frontend HTML/C
 - Mover carpetas o renombrar el paquete/clase `main` (rompe el comando de ejecución y las rutas del frontend).
 
 ## Decisiones
-- Repo público. Licencia: pendiente de que Samuel decida (no saber si es práctica de clase o proyecto propio).
+- Repo público. Proyecto propio de Samuel (confirmado 2026-12-08). Licencia MIT.
 - `.gitignore` basado en la plantilla oficial Java de github/gitignore + IDEs y SO.
 
 ## Mejoras conocidas (no hechas)
