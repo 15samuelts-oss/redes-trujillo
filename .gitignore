@@ -11,6 +11,17 @@
 /build/
 /out/
 *.log
+*.zip
+*.tar.gz
+*.rar
+
+# BlueJ y J2ME (plantilla oficial github/gitignore Java.gitignore)
+*.ctxt
+.mtj.tmp/
+
+# Logs de caída de la JVM
+hs_err_pid*
+replay_pid*
 
 # ==========================================
 # 2. CONFIGURACIÓN DE IDEs Y EDITORES
@@ -21,7 +32,6 @@
 .project
 .settings/
 *.tmp
-*.bak
 *.mec
 
 # Visual Studio Code
